@@ -1,8 +1,18 @@
+set_project("morrowvale")
+set_version("v0.0.2")
+set_languages("c23")
+
 add_rules("mode.debug", "mode.release")
 
-target("morrowvale")
+add_rules("plugin.compile_commands.autoupdate")
+
+target("vale")
 set_kind("binary")
 add_files("src/*.c")
+
+add_configfiles("src/version.h.in")
+set_configdir("$(builddir)/generated")
+add_includedirs("$(builddir)/generated")
 
 -- How to configure project?
 --

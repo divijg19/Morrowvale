@@ -1,0 +1,6 @@
+#ifndef MORROWVALE_VERSION_H
+#define MORROWVALE_VERSION_H
+
+#define MORROWVALE_VERSION "${VERSION}"
+
+#endif
